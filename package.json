@@ -1,0 +1,9 @@
+{
+  "name": "mi-tipografia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prueba de vectorización de escritura a mano",
+  "dependencies": {
+    "potrace": "^2.1.8"
+  }
+}
